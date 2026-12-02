@@ -42,8 +42,13 @@ h1 em{font-style:normal;color:var(--lime);text-shadow:0 0 35px #c7ff4a22}
 .services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;padding:18px 0 95px}
 .card{--glow:var(--lime);position:relative;min-height:255px;padding:25px 24px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#ffffff0d,#ffffff03);overflow:hidden;isolation:isolate;transition:transform .35s,border-color .35s,background .35s;animation:rise .65s both}
 .card:before{content:"";position:absolute;z-index:-1;width:170px;height:170px;left:-100px;bottom:-110px;border-radius:50%;background:var(--glow);filter:blur(75px);opacity:.18;transition:.35s}
-.card:hover{transform:translateY(-8px);border-color:color-mix(in srgb,var(--glow) 55%,transparent);background:linear-gradient(145deg,#ffffff12,#ffffff05)}
-.card:hover:before{opacity:.42;transform:scale(1.25)}
+.card:hover{transform:translateY(-8px);border-color:color-mix(in srgb,var(--glow) 82%,white);background:linear-gradient(135deg,color-mix(in srgb,var(--glow) 88%,white),color-mix(in srgb,var(--glow) 72%,#101725));box-shadow:0 20px 55px color-mix(in srgb,var(--glow) 22%,transparent)}
+.card:hover:before{opacity:.12;transform:scale(1.25)}
+.card:hover h2,.card:hover .number,.card:hover .card-foot{color:#101725}
+.card:hover p{color:#172333}
+.card:hover .tag{background:#10172518;color:#101725}
+.card:hover .icon{background:#ffffff70;border-color:#ffffffa0;color:#101725}
+.card h2,.card p,.card .tag,.card .icon,.card .number,.card .card-foot{transition:color .3s,background .3s,border-color .3s}
 .card[hidden]{display:none}
 .card:nth-child(3n+2){--glow:var(--cyan)}.card:nth-child(3n){--glow:var(--violet)}
 .card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
