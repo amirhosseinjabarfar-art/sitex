@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<meta name="description" content="خدمات سایتکس؛ طراحی سایت فروشگاهی و اختصاصی، مینی‌سایت، کارت تبریک دیجیتال، پنل پیامکی، چت پشتیبانی و راهکارهای هوشمند.">
+<title>خدمات ما | SITEX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090b12;--panel:#121725;--text:#f4f7fb;--muted:#9aa5b7;--line:rgba(255,255,255,.1);--lime:#c7ff4a;--cyan:#57e6f4;--violet:#9b8cff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Estedad",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.85;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.023) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.023) 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(#000,transparent 90%)}
+a{color:inherit;text-decoration:none}
+.ambient{position:fixed;z-index:-1;width:380px;height:380px;border-radius:50%;filter:blur(110px);opacity:.13;pointer-events:none}
+.ambient.a{background:#3d69ff;right:-180px;top:8%}.ambient.b{background:#9a55ff;left:-180px;bottom:0}.ambient.c{background:#baff4b;width:220px;height:220px;left:40%;top:48%;opacity:.07}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:12px;z-index:20;padding-top:12px}
+.nav{width:min(1200px,calc(100% - 28px));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 12px;border:1px solid var(--line);border-radius:20px;background:rgba(12,15,24,.82);backdrop-filter:blur(20px);box-shadow:0 12px 45px #0005}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px "Space Grotesk",sans-serif;direction:ltr}
+.mark{width:40px;height:40px;display:grid;place-items:center;border-radius:13px;background:var(--lime);color:#090b12;font:900 23px "Estedad";box-shadow:0 0 25px #c7ff4a33}
+.navlinks{display:flex;gap:8px;align-items:center}.navlinks a{font-size:12px;color:#b7c0ce;padding:9px 12px;border-radius:11px;transition:.25s}.navlinks a:hover{color:var(--lime);background:#ffffff0d}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:13px;background:var(--lime);color:#10140a;font-size:12px;font-weight:900;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #c7ff4a26}
+.menu{display:none;background:transparent;font-size:25px;padding:4px 10px}
+.hero{padding:105px 0 68px;text-align:center;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #c7ff4a38;background:#c7ff4a0b;color:#ddff9b;border-radius:99px;font-size:11px;font-weight:800}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 6px #c7ff4a18}
+h1{font-size:clamp(39px,6.2vw,72px);line-height:1.35;font-weight:900;letter-spacing:-2px;margin:22px auto 15px}
+h1 em{font-style:normal;color:var(--lime);text-shadow:0 0 35px #c7ff4a22}
+.hero p{max-width:680px;margin:auto;color:var(--muted);font-size:15px;line-height:2.2}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:27px}
+.outline{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid #ffffff25;border-radius:13px;color:#e5eaf2;font-size:12px;font-weight:700;transition:.25s}.outline:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
+.hero-meta{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:27px;color:#7e8a9e;font-size:11px}.hero-meta span:before{content:"✦";color:var(--lime);margin-left:7px}
+.tools{padding:12px 0 25px}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
+.filter{padding:9px 15px;border:1px solid var(--line);border-radius:99px;background:#ffffff06;color:#aeb8c8;font:700 11px "Estedad";transition:.25s}
+.filter:hover,.filter.active{background:var(--lime);color:#10140a;border-color:var(--lime)}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;padding:18px 0 95px}
+.card{--glow:var(--lime);position:relative;min-height:255px;padding:25px 24px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#ffffff0d,#ffffff03);overflow:hidden;isolation:isolate;transition:transform .35s,border-color .35s,background .35s;animation:rise .65s both}
+.card:before{content:"";position:absolute;z-index:-1;width:170px;height:170px;left:-100px;bottom:-110px;border-radius:50%;background:var(--glow);filter:blur(75px);opacity:.18;transition:.35s}
+.card:hover{transform:translateY(-8px);border-color:color-mix(in srgb,var(--glow) 55%,transparent);background:linear-gradient(145deg,#ffffff12,#ffffff05)}
+.card:hover:before{opacity:.42;transform:scale(1.25)}
+.card[hidden]{display:none}
+.card:nth-child(3n+2){--glow:var(--cyan)}.card:nth-child(3n){--glow:var(--violet)}
+.card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.icon{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;background:color-mix(in srgb,var(--glow) 13%,transparent);border:1px solid color-mix(in srgb,var(--glow) 25%,transparent);color:var(--glow);font-size:25px}
+.number{font:600 11px "Space Grotesk";color:#667287;direction:ltr}
+.tag{display:inline-block;padding:4px 9px;border-radius:99px;background:#ffffff0a;color:#aab5c6;font-size:9px;margin-bottom:8px}
+.card h2{font-size:17px;font-weight:900;margin-bottom:8px}
+.card p{font-size:12px;color:var(--muted);line-height:2.05}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:20px;color:var(--glow);font-size:11px;font-weight:800}
+.card-foot b{font:700 18px Arial;direction:ltr;transition:transform .25s}.card:hover .card-foot b{transform:translateX(-4px)}
+.bottom{padding:0 0 90px}
+.contact{position:relative;overflow:hidden;padding:38px;border:1px solid #c7ff4a35;border-radius:28px;background:linear-gradient(120deg,#c7ff4a12,#57e6f40a 55%,#9b8cff12);display:flex;align-items:center;justify-content:space-between;gap:25px}
+.contact:after{content:"";position:absolute;width:220px;height:220px;left:15%;top:-170px;background:var(--lime);filter:blur(90px);opacity:.15}
+.contact h2{font-size:clamp(23px,3vw,34px);font-weight:900;margin-bottom:7px}.contact h2 em{font-style:normal;color:var(--lime)}
+.contact p{color:var(--muted);font-size:12px;max-width:600px}
+footer{border-top:1px solid var(--line);padding:24px 0 30px;color:#788499;font-size:11px}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.footer b{font:700 15px "Space Grotesk";color:var(--lime);direction:ltr}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{gap:0}.navlinks a{padding:8px}}
+@media(max-width:620px){.wrap{width:min(100% - 28px,520px)}.nav{width:calc(100% - 20px)}.navlinks{display:none;position:absolute;top:68px;right:0;left:0;padding:10px;border:1px solid var(--line);border-radius:16px;background:#111725;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:11px 13px}.menu{display:block}.nav>.btn{display:none}.hero{padding:82px 0 42px}h1{letter-spacing:-1px}.hero p{font-size:13px}.services{grid-template-columns:1fr;gap:12px;padding-bottom:65px}.card{min-height:220px;padding:22px}.contact{padding:25px;align-items:flex-start;flex-direction:column}.hero-meta{gap:10px 17px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ambient a"></div><div class="ambient b"></div><div class="ambient c"></div>
+<header><nav class="nav">
+<a class="brand" href="index.html" aria-label="بازگشت به سایتکس"><span class="mark">S</span><span>SITEX</span></a>
+<div class="navlinks" id="navlinks"><a href="index.html">صفحه اصلی</a><a href="#services">خدمات ما</a><a href="#contact">ارتباط با ما</a></div>
+<a class="btn" href="https://rubika.ir/amirtbpedit" target="_blank" rel="noopener">ثبت درخواست <span>↗</span></a>
+<button class="menu" id="menu" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+</nav></header>
+<main>
+<section class="hero wrap">
+<span class="eyebrow"><i class="pulse"></i> SITEX DIGITAL SERVICES</span>
+<h1>هر ایده‌ای، یک راه برای <em>ساخته‌شدن</em></h1>
+<p>از طراحی وب‌سایت و ابزارهای هوشمند تا تجربه‌های سرگرم‌کننده؛ خدمات سایتکس برای تبدیل ایده‌ها به محصولات دیجیتال کاربردی و اختصاصی طراحی شده‌اند</p>
+<div class="hero-actions"><a class="btn" href="#services">مشاهده خدمات <span>↓</span></a><a class="outline" href="https://rubika.ir/amirtbpedit" target="_blank" rel="noopener">مشاوره و ثبت درخواست ↗</a></div>
+<div class="hero-meta"><span>طراحی اختصاصی</span><span>نمایش واکنش‌گرا</span><span>هماهنگی مستقیم</span></div>
+</section>
+<section class="tools wrap" aria-label="دسته‌بندی خدمات"><div class="filters" id="filters">
+<button class="filter active" data-filter="all">همه خدمات</button><button class="filter" data-filter="web">طراحی وب‌سایت</button><button class="filter" data-filter="tools">ابزارهای دیجیتال</button><button class="filter" data-filter="creative">خلاقیت و سرگرمی</button>
+</div></section>
+<section class="services wrap" id="services" aria-label="فهرست خدمات">
+<article class="card" data-category="web"><div class="card-top"><span class="icon">▦</span><span class="number">01 / WEB</span></div><span class="tag">فروش و تجارت</span><h2>ساخت سایت فروشگاهی</h2><p>فروشگاه اینترنتی با صفحه محصولات، دسته‌بندی، سبد خرید، مدیریت سفارش‌ها و پنل مدیریت متناسب با کسب‌وکار</p><div class="card-foot"><span>فروش آنلاین و مدیریت ساده</span><b>↗</b></div></article>
+<article class="card" data-category="web"><div class="card-top"><span class="icon">⌘</span><span class="number">02 / WEB</span></div><span class="tag">وب‌سایت اختصاصی</span><h2>ساخت انواع سایت‌های دیگر</h2><p>طراحی سایت شرکتی، شخصی، نمونه‌کار، معرفی خدمات، آموزشی، خبری، رویدادی و سامانه‌های اختصاصی بر اساس نیاز پروژه</p><div class="card-foot"><span>متناسب با ایده شما</span><b>↗</b></div></article>
+<article class="card" data-category="creative"><div class="card-top"><span class="icon">✉</span><span class="number">03 / DIGITAL</span></div><span class="tag">مناسبت‌ها و هدیه</span><h2>ساخت کارت تبریک دیجیتال</h2><p>کارت‌های تبریک تعاملی و شخصی‌سازی‌شده برای تولد، مناسبت‌ها، دعوت‌نامه و پیام‌های ویژه با طراحی اختصاصی</p><div class="card-foot"><span>یک یادگاری دیجیتال خاص</span><b>↗</b></div></article>
+<article class="card" data-category="tools"><div class="card-top"><span class="icon">▤</span><span class="number">04 / TOOLS</span></div><span class="tag">پیام و احراز هویت</span><h2>ساخت پنل پیامکی</h2><p>پنل مدیریت پیامک برای ارتباط با کاربران، پیام‌های اطلاع‌رسانی و کدهای یک‌بارمصرف؛ اتصال ارسال پیامک وابسته به سرویس‌دهنده و تعرفه آن است</p><div class="card-foot"><span>مدیریت پیام‌های کاربران</span><b>↗</b></div></article>
+<article class="card" data-category="tools"><div class="card-top"><span class="icon">₿</span><span class="number">05 / PAYMENTS</span></div><span class="tag">پرداخت آنلاین</span><h2>طراحی سایت درگاه پرداخت</h2><p>طراحی رابط و صفحات پرداخت و پیاده‌سازی اتصال به درگاه رسمی پرداخت، با رعایت الزامات و تأییدیه‌های ارائه‌دهنده درگاه</p><div class="card-foot"><span>تجربه پرداخت منظم</span><b>↗</b></div></article>
+<article class="card" data-category="tools"><div class="card-top"><span class="icon">☏</span><span class="number">06 / SUPPORT</span></div><span class="tag">ارتباط با مشتری</span><h2>ساخت چت پشتیبانی</h2><p>گفت‌وگوی آنلاین کاربران با پشتیبانی، نمایش پیام‌ها و پنل پاسخ‌گویی برای مدیریت درخواست‌ها و پیگیری مکالمه‌ها</p><div class="card-foot"><span>پشتیبانی در دسترس</span><b>↗</b></div></article>
+<article class="card" data-category="web"><div class="card-top"><span class="icon">▣</span><span class="number">07 / MINI SITE</span></div><span class="tag">معرفی سریع</span><h2>ساخت مینی‌سایت</h2><p>صفحه‌ای جمع‌وجور و اختصاصی برای معرفی شخص، برند، خدمات یا راه‌های ارتباطی؛ مناسب لینک شبکه‌های اجتماعی</p><div class="card-foot"><span>همه‌چیز در یک صفحه</span><b>↗</b></div></article>
+<article class="card" data-category="creative"><div class="card-top"><span class="icon">✧</span><span class="number">08 / AI STUDIO</span></div><span class="tag">تولید محتوای هوشمند</span><h2>متن و تصاویر سایت با هوش مصنوعی</h2><p>کمک به آماده‌سازی متن معرفی، توضیحات خدمات و محصولات، ایده‌های محتوایی و تصاویر متناسب با هویت بصری سایت</p><div class="card-foot"><span>محتوای هماهنگ با برند</span><b>↗</b></div></article>
+<article class="card" data-category="creative"><div class="card-top"><span class="icon">♜</span><span class="number">09 / GAME</span></div><span class="tag">تجربه تعاملی</span><h2>قابلیت‌های سرگرمی برای بازی</h2><p>طراحی بخش‌هایی مثل مسابقه، آزمون، امتیازدهی، جدول رتبه‌بندی، گردونه شانس و امکانات تعاملی متناسب با بازی</p><div class="card-foot"><span>بازی را جذاب‌تر کن</span><b>↗</b></div></article>
+<article class="card" data-category="web"><div class="card-top"><span class="icon">↗</span><span class="number">10 / LINK HUB</span></div><span class="tag">مدیریت لینک‌ها</span><h2>پلتفرم لینک من</h2><p>ساخت صفحه لینک اختصاصی برای جمع‌آوری شبکه‌های اجتماعی، وب‌سایت، راه‌های تماس و لینک‌های مهم در یک آدرس</p><div class="card-foot"><span>یک لینک، همه مسیرها</span><b>↗</b></div></article>
+<article class="card" data-category="tools"><div class="card-top"><span class="icon">▣</span><span class="number">11 / DASHBOARD</span></div><span class="tag">مدیریت پروژه</span><h2>ساخت پنل مدیریت اختصاصی</h2><p>پنل برای مدیریت کاربران، محتوا، سفارش‌ها، محصولات، گزارش‌ها و تنظیمات؛ با سطح دسترسی متناسب با پروژه</p><div class="card-foot"><span>کنترل متمرکز امکانات</span><b>↗</b></div></article>
+<article class="card" data-category="web"><div class="card-top"><span class="icon">▧</span><span class="number">12 / WEB APP</span></div><span class="tag">سامانه‌های آنلاین</span><h2>ساخت سامانه و وب‌اپلیکیشن</h2><p>پیاده‌سازی سامانه رزرو، ثبت‌نام، مدیریت رویداد، آموزش آنلاین و ابزارهای تحت وب با امکانات سفارشی</p><div class="card-foot"><span>فراتر از یک وب‌سایت ساده</span><b>↗</b></div></article>
+<article class="card" data-category="creative"><div class="card-top"><span class="icon">▤</span><span class="number">13 / DIGITAL CARD</span></div><span class="tag">معرفی و ارتباط</span><h2>ساخت کارت ویزیت دیجیتال</h2><p>کارت معرفی آنلاین با اطلاعات تماس، شبکه‌های اجتماعی، موقعیت و راه‌های ارتباطی در قالبی شیک و قابل اشتراک</p><div class="card-foot"><span>معرفی حرفه‌ای شما</span><b>↗</b></div></article>
+<article class="card" data-category="tools"><div class="card-top"><span class="icon">◉</span><span class="number">14 / AUTOMATION</span></div><span class="tag">فرایندهای هوشمند</span><h2>اتصال و خودکارسازی خدمات</h2><p>اتصال بخش‌های مختلف سایت به سرویس‌های موردنیاز، اعلان‌ها و فرایندهای خودکار بر اساس امکانات فنی و سرویس‌های قابل دسترس</p><div class="card-foot"><span>کارهای تکراری، ساده‌تر</span><b>↗</b></div></article>
+<article class="card" data-category="web"><div class="card-top"><span class="icon">◇</span><span class="number">15 / CUSTOM</span></div><span class="tag">ایده‌های ویژه</span><h2>طراحی تجربه دیجیتال اختصاصی</h2><p>ساخت صفحات تعاملی، ابزارهای آنلاین و ایده‌هایی که قالب آماده ندارند؛ از طراحی اولیه تا توسعه و تحویل</p><div class="card-foot"><span>ایده‌ات را مطرح کن</span><b>↗</b></div></article>
+</section>
+<section class="bottom wrap" id="contact"><div class="contact"><div><h2>برای شروع، <em>از ایده‌ات بگو</em></h2><p>نوع خدمت، امکانات موردنظرت و جزئیات پروژه را در روبیکا مطرح کن تا درباره مسیر اجرا هماهنگ کنیم</p></div><a class="btn" href="https://rubika.ir/amirtbpedit" target="_blank" rel="noopener">گفت‌وگو در روبیکا <span>↗</span></a></div></section>
+</main>
+<footer><div class="wrap footer"><b>SITEX</b><span>طراحی و توسعه توسط امیر حسین جبارفر</span><span>© <span id="year"></span> تمام حقوق محفوظ است</span></div></footer>
+<script>
+const menu=document.getElementById("menu"),nav=document.getElementById("navlinks");
+menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.textContent=open?"×":"☰";menu.setAttribute("aria-expanded",String(open));});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.textContent="☰";menu.setAttribute("aria-expanded","false");}));
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));btn.classList.add("active");const key=btn.dataset.filter;document.querySelectorAll(".card").forEach(card=>{card.hidden=key!=="all"&&card.dataset.category!==key;});}));
+document.getElementById("year").textContent=new Date().getFullYear();
+if("IntersectionObserver"in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target);}}),{threshold:.1});document.querySelectorAll(".reveal").forEach(el=>io.observe(el));}
+</script>
+</body>
+</html>
