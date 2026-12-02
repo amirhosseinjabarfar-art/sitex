@@ -837,6 +837,16 @@ footer{padding:30px 0 40px}
 .sitex-aparat-frame{height:auto;aspect-ratio:16/9;min-height:0}
 .sitex-aparat-frame>div{width:100%;height:100%;min-height:0}
 .sitex-aparat-frame iframe{display:block;width:100%!important;height:100%!important;min-height:0;border:0}
+
+/* Featured shortcut to the full services page */
+.services-shortcut{--shortcut-glow:#57e6f4;position:relative;display:flex;align-items:center;gap:17px;width:min(100%,560px);margin-top:22px;padding:17px 19px;border:1px solid rgba(87,230,244,.32);border-radius:22px;overflow:hidden;isolation:isolate;background:linear-gradient(115deg,rgba(87,230,244,.13),rgba(155,140,255,.09) 52%,rgba(199,255,74,.07));box-shadow:0 12px 38px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.08);transition:transform .35s,border-color .35s,box-shadow .35s}
+.services-shortcut::before{content:"";position:absolute;z-index:-1;inset:-70% auto -70% -30%;width:45%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.13),transparent);transform:skewX(-22deg);transition:left .7s}
+.services-shortcut:hover{transform:translateY(-6px);border-color:var(--cyan);box-shadow:0 20px 48px rgba(0,0,0,.3),0 0 28px rgba(87,230,244,.15)}
+.services-shortcut:hover::before{left:120%}
+.services-shortcut-icon{width:53px;height:53px;flex:none;display:grid;place-items:center;border-radius:17px;color:#071318;background:linear-gradient(135deg,var(--cyan),#a4f5ff);font-size:27px;font-weight:900;box-shadow:0 0 25px rgba(87,230,244,.25)}
+.services-shortcut-copy{min-width:0;flex:1}.services-shortcut-kicker{display:block;color:var(--cyan);font:700 9px "Space Grotesk","Estedad",sans-serif;letter-spacing:1.6px;direction:ltr;text-align:right}.services-shortcut-title{display:block;margin-top:2px;color:#f5fbff;font-size:16px;font-weight:900}.services-shortcut-desc{display:block;margin-top:2px;color:#aebdcb;font-size:11px;line-height:1.8}.services-shortcut-arrow{flex:none;width:37px;height:37px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.17);border-radius:12px;color:var(--cyan);font:700 21px Arial;transition:transform .3s,background .3s}.services-shortcut:hover .services-shortcut-arrow{transform:translateX(-4px);background:rgba(87,230,244,.12)}
+@media(max-width:600px){.services-shortcut{gap:12px;padding:14px;border-radius:18px}.services-shortcut-icon{width:46px;height:46px;border-radius:14px;font-size:23px}.services-shortcut-title{font-size:14px}.services-shortcut-desc{font-size:10px}.services-shortcut-arrow{width:33px;height:33px}}
+@media(prefers-reduced-motion:reduce){.services-shortcut,.services-shortcut::before,.services-shortcut-arrow{transition:none}}
 </style>
 
 
@@ -864,6 +874,11 @@ footer{padding:30px 0 40px}
    <h1>ایده‌ات را به یک<br><span class="accent">تجربه دیجیتال</span><br>تبدیل کن</h1>
    <p class="hero-copy">من <strong>امیر حسین جبارفر</strong> هستم. وب‌سایت‌هایی طراحی می‌کنم که فقط زیبا نیستند؛ برای هدف مشخص ساخته می‌شوند. از فروشگاه اختصاصی تا سامانه‌های پروژه‌محور، همراه با <strong>پنل مدیریت اختصاصی</strong> و امکاناتی که دقیقاً با نیاز کسب‌وکار تو هماهنگ‌اند</p>
    <div class="hero-buttons"><a class="cta" href="https://rubika.ir/amirtbpedit" target="_blank" rel="noopener">درباره پروژه‌ات صحبت کنیم <span class="arrow">↗</span></a><a class="cta-outline" href="#plans">مشاهده پلن‌ها <span class="arrow">↓</span></a></div>
+   <a class="services-shortcut reveal" href="services.html" aria-label="ورود به صفحه خدمات ما">
+    <span class="services-shortcut-icon" aria-hidden="true">✧</span>
+    <span class="services-shortcut-copy"><span class="services-shortcut-kicker">EXPLORE OUR SERVICES</span><strong class="services-shortcut-title">همه خدمات SITEX در یک نگاه</strong><span class="services-shortcut-desc">برای دیدن تمام خدمات و امکانات قابل‌سفارش وارد این صفحه شو</span></span>
+    <span class="services-shortcut-arrow" aria-hidden="true">↗</span>
+   </a>
    <div class="hero-meta"><span><b class="tiny-check">✦</b> طراحی کاملاً اختصاصی</span><span><b class="tiny-check">✦</b> پنل مدیریت متناسب با پروژه</span><span><b class="tiny-check">✦</b> واکنش‌گرا و قابل توسعه</span></div>
   </div>
   <div class="hero-art amir-hero-art" aria-label="نمای سه‌بعدی دیجیتالی نام SITEX">
