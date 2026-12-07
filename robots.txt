@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://amirhosseinjabarfar-art.github.io/sitemaker/sitemap.xml
