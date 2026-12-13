@@ -1330,5 +1330,23 @@ footer{padding:30px 0 40px}
  }
 
 </script>
+<script>
+  (function (d, t) {
+    var BASE_URL = "https://widget.mu.chat";
+    var g = d.createElement(t);
+    var s = d.getElementsByTagName(t)[0];
+
+    g.src = BASE_URL + "/sdk.js";
+    g.async = true;
+    s.parentNode.insertBefore(g, s);
+
+    g.onload = function () {
+      window.muchatSDK.run({
+        websiteToken: "pjt9YS6QWKqy",
+        baseUrl: BASE_URL
+      });
+    };
+  })(document, "script");
+</script>
 </body>
 </html>
